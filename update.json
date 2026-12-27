@@ -1,7 +1,10 @@
 {
   "version_code": 1,
-  "update_title": "Update available",
-  "update_summary": "Line 1\nLine 2",
-  "apk_url": "https://github.com/whymekyu/uploads/releases/download/uploads/app.apk",
-  "daemon_url": "https://github.com/whymekyu/uploads/releases/download/uploads/surrya"
+  "update_title": "App Update Available",
+  "update_summary": "Bug fixes and improvements",
+  "apk_url": "https://github.com/whymekyu/uploads/releases/download/v1.0/app-release.apk",
+  "apk_sha256": "a16bf908e65b461680aab29120a4315800661a6c4b3185b622004823d070aa2e",
+  "daemon_version": "1.0",
+  "daemon_url": "https://github.com/whymekyu/uploads/releases/download/v1.0/bwiulu",
+  "daemon_sha256": "179a7d99ff503f23a4cc30bd301677c05dbe4f54f3addeef3043b50d76430e12"
 }
