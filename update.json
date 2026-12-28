@@ -3,8 +3,8 @@
   "update_title": "App Update Available",
   "update_summary": "Bug fixes and improvements",
   "apk_url": "https://github.com/whymekyu/uploads/releases/download/v1.0/app-release.apk",
-  "apk_sha256": "6cf08a5e541f07cd26f6f008d46fc53f3e876c938eb58eb947f289f98c68eac1",
+  "apk_sha256": "32659e171795c4cb71efe8391b12f53e0c98617e3d89b0ce4a57b87d7bb474a5",
   "daemon_version": "1.0",
   "daemon_url": "https://github.com/whymekyu/uploads/releases/download/v1.0/bwiulu",
-  "daemon_sha256": "f762429d57ab6b00955d3acd8ee2b38f5623ccb8f2034263e0df52815dd1e2ca"
+  "daemon_sha256": "860c0aec196ac52690e4ceb5eb58d7dcdef7852f513f4556aa4084bf0395f935"
 }
